@@ -1,0 +1,9 @@
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+pytest>=8,<9
+langgraph>=0.2,<1
+langchain-google-genai>=2,<4
+langchain-community>=0.3,<1
+langchain-text-splitters>=0.3,<2
+faiss-cpu>=1.8,<2
+pypdf>=5,<7

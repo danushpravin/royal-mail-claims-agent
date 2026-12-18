@@ -1,0 +1,24 @@
+[
+  {
+    "case_id": "synthetic-damage-001",
+    "claim_reference": "CLM-SYN-001",
+    "tracking_reference": "RM10001",
+    "customer_description": "The parcel arrived with a crushed corner and a cracked ceramic mug.",
+    "packaging_image": "uploads/synthetic-damage-001-packaging.jpg",
+    "contents_image": "uploads/synthetic-damage-001-contents.jpg",
+    "proof_of_value_document": "uploads/synthetic-damage-001-receipt.pdf",
+    "expected_review": false,
+    "notes": "Illustrative only; evidence files are not included."
+  },
+  {
+    "case_id": "synthetic-damage-002",
+    "claim_reference": "CLM-SYN-002",
+    "tracking_reference": "RM10002",
+    "customer_description": "The parcel has not arrived and tracking still shows it in transit.",
+    "packaging_image": "uploads/synthetic-damage-002-packaging.jpg",
+    "contents_image": "uploads/synthetic-damage-002-contents.jpg",
+    "proof_of_value_document": "uploads/synthetic-damage-002-receipt.pdf",
+    "expected_review": true,
+    "notes": "Late/not-received example with no delivery event or promised date; human review is expected."
+  }
+]
